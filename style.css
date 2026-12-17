@@ -459,3 +459,106 @@ html, body {
         padding: 5px 8px;
     }
 }
+
+/* ===== FIX MOBILE HORIZONTAL OVERFLOW ===== */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+#mainNav,
+header,
+section,
+footer {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+}
+
+.row {
+    max-width: 100%;
+}
+
+/* Fix floating profile chips */
+.avatar-wrap {
+    max-width: 100%;
+}
+
+.float-chip {
+    max-width: 42%;
+}
+
+/* Fix animated skills orbit */
+.orbit {
+    width: var(--size);
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+/* Fix project slider */
+#caseSlides {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.case-slide {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.case-info,
+.case-media {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.case-info * {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 991px) {
+    .case-slide {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .row {
+        --bs-gutter-x: 1rem;
+    }
+
+    .orbit {
+        --size: min(300px, 82vw);
+    }
+
+    .chip-1 {
+        left: 0;
+    }
+
+    .chip-2 {
+        left: 0;
+    }
+
+    .chip-3 {
+        right: 0;
+    }
+}
+screenWidth
